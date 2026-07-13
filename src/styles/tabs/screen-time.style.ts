@@ -1,0 +1,151 @@
+import { StyleSheet } from 'react-native';
+import { height, ResponsiveScaling, width } from '@/shared/utils/responsive';
+
+export const styles = StyleSheet.create({
+  safeArea: { flex: 1, backgroundColor: '#F3F4F6' },
+
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#fff',
+    paddingHorizontal: width(5),
+    paddingTop: height(2),
+    paddingBottom: height(1.5),
+    gap: width(3),
+  },
+  headerTitle: {
+    fontSize: ResponsiveScaling(2.3),
+    fontWeight: '700',
+    color: '#111827',
+  },
+
+  totalCard: {
+    backgroundColor: '#3B5BDB',
+    marginHorizontal: width(5),
+    marginTop: height(2),
+    borderRadius: ResponsiveScaling(1.5),
+    padding: width(5),
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  totalLabel: {
+    fontSize: ResponsiveScaling(1.6),
+    color: 'rgba(255,255,255,0.8)',
+    marginBottom: height(0.5),
+  },
+  totalValue: {
+    fontSize: ResponsiveScaling(3),
+    fontWeight: '700',
+    color: '#fff',
+  },
+  totalIcon: {
+    width: width(14),
+    height: width(14),
+    borderRadius: width(7),
+    backgroundColor: 'rgba(255,255,255,0.15)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  sectionTitle: {
+    fontSize: ResponsiveScaling(1.7),
+    fontWeight: '600',
+    color: '#6B7280',
+    marginHorizontal: width(5),
+    marginTop: height(2.5),
+    marginBottom: height(1),
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+
+  appCard: {
+    backgroundColor: '#fff',
+    marginHorizontal: width(5),
+    marginBottom: height(1),
+    borderRadius: ResponsiveScaling(1.2),
+    padding: width(4),
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 3,
+    elevation: 1,
+  },
+  appRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: height(1),
+  },
+  appName: {
+    fontSize: ResponsiveScaling(1.8),
+    fontWeight: '600',
+    color: '#111827',
+    flex: 1,
+  },
+  appTime: {
+    fontSize: ResponsiveScaling(1.7),
+    color: '#6B7280',
+    fontWeight: '500',
+  },
+  progressTrack: {
+    height: height(0.8),
+    backgroundColor: '#F3F4F6',
+    borderRadius: 99,
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    backgroundColor: '#3B5BDB',
+    borderRadius: 99,
+  },
+
+  permissionCard: {
+    backgroundColor: '#fff',
+    margin: width(5),
+    borderRadius: ResponsiveScaling(2),
+    padding: width(6),
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.06,
+    shadowRadius: 8,
+    elevation: 2,
+  },
+  permissionIconCircle: {
+    width: width(20),
+    height: width(20),
+    borderRadius: width(10),
+    backgroundColor: '#EEF2FF',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: height(2),
+  },
+  permissionTitle: {
+    fontSize: ResponsiveScaling(2.2),
+    fontWeight: '700',
+    color: '#111827',
+    textAlign: 'center',
+    marginBottom: height(1),
+  },
+  permissionSubtitle: {
+    fontSize: ResponsiveScaling(1.65),
+    color: '#6B7280',
+    textAlign: 'center',
+    lineHeight: ResponsiveScaling(2.6),
+    marginBottom: height(3),
+  },
+  permissionButton: {
+    backgroundColor: '#3B5BDB',
+    borderRadius: ResponsiveScaling(1.3),
+    paddingVertical: height(1.8),
+    paddingHorizontal: width(10),
+    alignSelf: 'stretch',
+    alignItems: 'center',
+  },
+  permissionButtonText: {
+    color: '#fff',
+    fontSize: ResponsiveScaling(2),
+    fontWeight: '600',
+  },
+});

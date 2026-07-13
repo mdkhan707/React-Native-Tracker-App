@@ -12,9 +12,17 @@
         {
           "origin": "https://n"
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
     ],
-    "name": "fit-app",
-    "slug": "fit-app"
+    "name": "FitTracker",
+    "slug": "fit-app",
+    "ios": {
+      "bundleIdentifier": "com.im-daniyalkhan.fit-app"
+    },
+    "android": {
+      "package": "com.imdaniyalkhan.fitapp"
+    }
   }
 }
