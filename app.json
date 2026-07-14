@@ -23,6 +23,14 @@
     },
     "android": {
       "package": "com.imdaniyalkhan.fitapp"
+    },
+    "extra": {
+      "router": {
+        "origin": "https://n"
+      },
+      "eas": {
+        "projectId": "597d45f2-b689-4cf2-a712-6414dc590b04"
+      }
     }
   }
 }
